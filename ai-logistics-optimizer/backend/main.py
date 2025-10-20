@@ -9,6 +9,7 @@ from fastapi.middleware.cors import CORSMiddleware
 import logging
 import sys
 from routes import router
+from routes_roadmap import router as roadmap_router
 
 # Configurar logging
 logging.basicConfig(
@@ -24,8 +25,8 @@ logger = logging.getLogger(__name__)
 # Crear aplicación FastAPI
 app = FastAPI(
     title="AI Logistics Optimizer API",
-    description="API para análisis y optimización de rutas logísticas mediante clustering",
-    version="1.0.0",
+    description="API para análisis y optimización de rutas logísticas mediante clustering. Soporta rutas simples (v1) y roadmaps multi-destino (v2)",
+    version="2.0.0",
     docs_url="/docs",
     redoc_url="/redoc"
 )
@@ -45,7 +46,8 @@ app.add_middleware(
 )
 
 # Registrar rutas
-app.include_router(router, tags=["optimization"])
+app.include_router(router, tags=["optimization-v1"])
+app.include_router(roadmap_router, tags=["optimization-v2"])
 
 logger.info("Aplicación FastAPI inicializada")
 
@@ -69,9 +71,13 @@ async def root():
     """Endpoint raíz"""
     return {
         "message": "AI Logistics Optimizer API",
-        "version": "1.0.0",
+        "version": "2.0.0",
         "docs": "/docs",
-        "health": "/health"
+        "health": "/health",
+        "api_versions": {
+            "v1": "/analyze-routes (rutas simples)",
+            "v2": "/api/v2/analyze-roadmaps (roadmaps multi-destino)"
+        }
     }
 
 
