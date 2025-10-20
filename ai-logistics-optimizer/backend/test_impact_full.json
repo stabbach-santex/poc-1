@@ -1,0 +1,1467 @@
+{
+  "cluster": {
+    "lat": -32.544816666666655,
+    "lon": -63.08572
+  },
+  "roadmaps": [
+    {
+      "roadmapId": "RM-2025-001",
+      "trackingNumber": "TRK-66916",
+      "code": "ROADMAP-001",
+      "transportUnit": {
+        "code": "TU-987",
+        "tractor": {
+          "licensePlate": "ABC-509",
+          "vin": "1HGBH41JXMN804917",
+          "brand": "Iveco",
+          "totalFuelTankVolume": 500,
+          "lastLatitude": -32.8895,
+          "lastLongitude": -68.8458,
+          "status": "active"
+        },
+        "trailer": {
+          "licensePlate": "XYZ-450",
+          "vin": "2HGBH41JXMN752578",
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 1
+            },
+            {
+              "cisternId": "CIST-2",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 2
+            }
+          ]
+        },
+        "status": "in_use",
+        "driver": 567
+      },
+      "driver": {
+        "driverId": 470,
+        "name": "Conductor 74",
+        "license": "B-93066875",
+        "phone": "+54 9 11 8647-7174"
+      },
+      "estimatedStart": "2025-10-21T04:49:35.750802",
+      "estimatedEnd": "2025-10-21T21:07:35.750802",
+      "startTimeArrival": null,
+      "totalDistance": 1749.56,
+      "totalLoadedDistance": 463.71,
+      "totalEmptyDistance": 1285.85,
+      "emptyDistanceRatio": 0.735,
+      "loadedVolumeTotal": 30000,
+      "cisternCapacity": 30000,
+      "utilizationRate": 0.265,
+      "roadmapDetails": [
+        {
+          "detailId": "RMD-001",
+          "sequence": 1,
+          "orderNumber": "ORD-9223",
+          "origin": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "origin",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750832",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "intermediate",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750836",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 463.71,
+          "drivingTime": 347,
+          "originStandbyTime": 30,
+          "destinationStandbyTime": 41,
+          "estimatedStart": "2025-10-21T04:49:35.750802",
+          "estimatedTimeArrival": "2025-10-21T10:36:35.750802",
+          "estimatedTimeDeparture": "2025-10-21T11:34:35.750802",
+          "loadStatus": "loaded",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 14060.229458053134,
+          "volumeRemaining": 15939.770541946866,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-C1",
+                "name": "Gasoil",
+                "code": "C1",
+                "type": "fuel"
+              },
+              "volume": 15939.770541946866,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750841",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-002",
+          "sequence": 2,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "depot",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750848",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "destination",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750849",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 521.1,
+          "drivingTime": 390,
+          "originStandbyTime": 22,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-21T11:34:35.750802",
+          "estimatedTimeArrival": "2025-10-21T18:04:35.750802",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 15939.770541946866,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750852",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-003",
+          "sequence": 3,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "depot",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750856",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "destination",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750857",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 764.75,
+          "drivingTime": 573,
+          "originStandbyTime": 12,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-21T11:34:35.750802",
+          "estimatedTimeArrival": "2025-10-21T21:07:35.750802",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 0,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750860",
+          "updatedAt": null,
+          "deletedAt": null
+        }
+      ],
+      "status": "pending",
+      "createdAt": "2025-10-20T06:49:35.750870",
+      "updatedAt": null,
+      "deletedAt": null
+    },
+    {
+      "roadmapId": "RM-2025-002",
+      "trackingNumber": "TRK-37061",
+      "code": "ROADMAP-002",
+      "transportUnit": {
+        "code": "TU-864",
+        "tractor": {
+          "licensePlate": "ABC-530",
+          "vin": "1HGBH41JXMN835595",
+          "brand": "Scania",
+          "totalFuelTankVolume": 500,
+          "lastLatitude": -26.8083,
+          "lastLongitude": -65.2176,
+          "status": "active"
+        },
+        "trailer": {
+          "licensePlate": "XYZ-537",
+          "vin": "2HGBH41JXMN444550",
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 1
+            },
+            {
+              "cisternId": "CIST-2",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 2
+            }
+          ]
+        },
+        "status": "in_use",
+        "driver": 909
+      },
+      "driver": {
+        "driverId": 686,
+        "name": "Conductor 30",
+        "license": "B-37506904",
+        "phone": "+54 9 11 8556-1543"
+      },
+      "estimatedStart": "2025-10-21T01:49:35.750875",
+      "estimatedEnd": "2025-10-22T22:01:35.750875",
+      "startTimeArrival": null,
+      "totalDistance": 3731.18,
+      "totalLoadedDistance": 1968.68,
+      "totalEmptyDistance": 1762.5,
+      "emptyDistanceRatio": 0.4724,
+      "loadedVolumeTotal": 30000,
+      "cisternCapacity": 30000,
+      "utilizationRate": 0.5276,
+      "roadmapDetails": [
+        {
+          "detailId": "RMD-001",
+          "sequence": 1,
+          "orderNumber": "ORD-3256",
+          "origin": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "origin",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750884",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-BUE",
+            "name": "Terminal Buenos Aires",
+            "companyName": "YPF",
+            "type": "intermediate",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "direction": "Ruta Nacional, Buenos Aires",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750885",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 1098.81,
+          "drivingTime": 824,
+          "originStandbyTime": 30,
+          "destinationStandbyTime": 58,
+          "estimatedStart": "2025-10-21T01:49:35.750875",
+          "estimatedTimeArrival": "2025-10-21T15:33:35.750875",
+          "estimatedTimeDeparture": "2025-10-21T16:22:35.750875",
+          "loadStatus": "loaded",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 14448.69519085598,
+          "volumeRemaining": 15551.30480914402,
+          "cisterns": [
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-B2",
+                "name": "Diesel Premium",
+                "code": "B2",
+                "type": "fuel"
+              },
+              "volume": 15551.30480914402,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750888",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-002",
+          "sequence": 2,
+          "orderNumber": "ORD-4362",
+          "origin": {
+            "code": "TERM-BUE",
+            "name": "Terminal Buenos Aires",
+            "companyName": "YPF",
+            "type": "intermediate",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "direction": "Ruta Nacional, Buenos Aires",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750896",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "intermediate",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750897",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 974.8,
+          "drivingTime": 731,
+          "originStandbyTime": 3,
+          "destinationStandbyTime": 60,
+          "estimatedStart": "2025-10-21T16:22:35.750875",
+          "estimatedTimeArrival": "2025-10-22T04:33:35.750875",
+          "estimatedTimeDeparture": "2025-10-22T05:20:35.750875",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 7451.517823015121,
+          "volumeRemaining": 8099.786986128898,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-B1",
+                "name": "Diesel",
+                "code": "B1",
+                "type": "fuel"
+              },
+              "volume": 4049.893493064449,
+              "unit": "liters"
+            },
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-A1",
+                "name": "Nafta Super",
+                "code": "A1",
+                "type": "fuel"
+              },
+              "volume": 4049.893493064449,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750900",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-003",
+          "sequence": 3,
+          "orderNumber": "ORD-3461",
+          "origin": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "intermediate",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750907",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-ROS",
+            "name": "Terminal Rosario",
+            "companyName": "Axion",
+            "type": "intermediate",
+            "latitude": -32.9468,
+            "longitude": -60.6393,
+            "direction": "Ruta Nacional, Rosario",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750908",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 764.94,
+          "drivingTime": 573,
+          "originStandbyTime": 27,
+          "destinationStandbyTime": 33,
+          "estimatedStart": "2025-10-22T05:20:35.750875",
+          "estimatedTimeArrival": "2025-10-22T14:53:35.750875",
+          "estimatedTimeDeparture": "2025-10-22T15:31:35.750875",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 8031.741230254313,
+          "volumeRemaining": 68.04575587458476,
+          "cisterns": [
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-A1",
+                "name": "Nafta Super",
+                "code": "A1",
+                "type": "fuel"
+              },
+              "volume": 68.04575587458476,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750911",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-004",
+          "sequence": 4,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-ROS",
+            "name": "Terminal Rosario",
+            "companyName": "Axion",
+            "type": "depot",
+            "latitude": -32.9468,
+            "longitude": -60.6393,
+            "direction": "Ruta Nacional, Rosario",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750917",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "destination",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750918",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 371.53,
+          "drivingTime": 278,
+          "originStandbyTime": 13,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-22T15:31:35.750875",
+          "estimatedTimeArrival": "2025-10-22T20:09:35.750875",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 68.04575587458476,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750920",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-005",
+          "sequence": 5,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "depot",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750924",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "destination",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750926",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 521.1,
+          "drivingTime": 390,
+          "originStandbyTime": 3,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-22T15:31:35.750875",
+          "estimatedTimeArrival": "2025-10-22T22:01:35.750875",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 0,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750929",
+          "updatedAt": null,
+          "deletedAt": null
+        }
+      ],
+      "status": "pending",
+      "createdAt": "2025-10-20T06:49:35.750938",
+      "updatedAt": null,
+      "deletedAt": null
+    },
+    {
+      "roadmapId": "RM-2025-003",
+      "trackingNumber": "TRK-90783",
+      "code": "ROADMAP-003",
+      "transportUnit": {
+        "code": "TU-786",
+        "tractor": {
+          "licensePlate": "ABC-469",
+          "vin": "1HGBH41JXMN214311",
+          "brand": "Iveco",
+          "totalFuelTankVolume": 500,
+          "lastLatitude": -31.6107,
+          "lastLongitude": -60.6973,
+          "status": "active"
+        },
+        "trailer": {
+          "licensePlate": "XYZ-711",
+          "vin": "2HGBH41JXMN161739",
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 1
+            },
+            {
+              "cisternId": "CIST-2",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 2
+            }
+          ]
+        },
+        "status": "in_use",
+        "driver": 527
+      },
+      "driver": {
+        "driverId": 123,
+        "name": "Conductor 17",
+        "license": "B-37729093",
+        "phone": "+54 9 11 5090-2606"
+      },
+      "estimatedStart": "2025-10-21T03:49:35.750942",
+      "estimatedEnd": "2025-10-23T03:51:35.750942",
+      "startTimeArrival": null,
+      "totalDistance": 3589.1,
+      "totalLoadedDistance": 1573.59,
+      "totalEmptyDistance": 2015.51,
+      "emptyDistanceRatio": 0.5616,
+      "loadedVolumeTotal": 30000,
+      "cisternCapacity": 30000,
+      "utilizationRate": 0.4384,
+      "roadmapDetails": [
+        {
+          "detailId": "RMD-001",
+          "sequence": 1,
+          "orderNumber": "ORD-5214",
+          "origin": {
+            "code": "TERM-SAN",
+            "name": "Terminal Santa Fe",
+            "companyName": "Shell",
+            "type": "origin",
+            "latitude": -31.6107,
+            "longitude": -60.6973,
+            "direction": "Ruta Nacional, Santa Fe",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750949",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "intermediate",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750950",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 330.73,
+          "drivingTime": 248,
+          "originStandbyTime": 30,
+          "destinationStandbyTime": 49,
+          "estimatedStart": "2025-10-21T03:49:35.750942",
+          "estimatedTimeArrival": "2025-10-21T07:57:35.750942",
+          "estimatedTimeDeparture": "2025-10-21T08:32:35.750942",
+          "loadStatus": "loaded",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 13106.393807218994,
+          "volumeRemaining": 16893.606192781008,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-B1",
+                "name": "Diesel",
+                "code": "B1",
+                "type": "fuel"
+              },
+              "volume": 16893.606192781008,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750953",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-002",
+          "sequence": 2,
+          "orderNumber": "ORD-6547",
+          "origin": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "intermediate",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750959",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-BUE",
+            "name": "Terminal Buenos Aires",
+            "companyName": "YPF",
+            "type": "intermediate",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "direction": "Ruta Nacional, Buenos Aires",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750961",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 653.81,
+          "drivingTime": 490,
+          "originStandbyTime": 10,
+          "destinationStandbyTime": 33,
+          "estimatedStart": "2025-10-21T08:32:35.750942",
+          "estimatedTimeArrival": "2025-10-21T16:42:35.750942",
+          "estimatedTimeDeparture": "2025-10-21T17:31:35.750942",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 7644.147524091678,
+          "volumeRemaining": 9249.45866868933,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-A1",
+                "name": "Nafta Super",
+                "code": "A1",
+                "type": "fuel"
+              },
+              "volume": 9249.45866868933,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750963",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-003",
+          "sequence": 3,
+          "orderNumber": "ORD-8821",
+          "origin": {
+            "code": "TERM-BUE",
+            "name": "Terminal Buenos Aires",
+            "companyName": "YPF",
+            "type": "intermediate",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "direction": "Ruta Nacional, Buenos Aires",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750971",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "intermediate",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750972",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 1067.15,
+          "drivingTime": 800,
+          "originStandbyTime": 1,
+          "destinationStandbyTime": 47,
+          "estimatedStart": "2025-10-21T17:31:35.750942",
+          "estimatedTimeArrival": "2025-10-22T06:51:35.750942",
+          "estimatedTimeDeparture": "2025-10-22T07:47:35.750942",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 5864.546802339586,
+          "volumeRemaining": 3384.9118663497447,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-C1",
+                "name": "Gasoil",
+                "code": "C1",
+                "type": "fuel"
+              },
+              "volume": 1692.4559331748724,
+              "unit": "liters"
+            },
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-A1",
+                "name": "Nafta Super",
+                "code": "A1",
+                "type": "fuel"
+              },
+              "volume": 1692.4559331748724,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750975",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-004",
+          "sequence": 4,
+          "orderNumber": "ORD-7087",
+          "origin": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "intermediate",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750979",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "intermediate",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750980",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 764.75,
+          "drivingTime": 573,
+          "originStandbyTime": 28,
+          "destinationStandbyTime": 46,
+          "estimatedStart": "2025-10-22T07:47:35.750942",
+          "estimatedTimeArrival": "2025-10-22T17:20:35.750942",
+          "estimatedTimeDeparture": "2025-10-22T18:12:35.750942",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 3384.9118663497447,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750983",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-005",
+          "sequence": 5,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "depot",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750988",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-SAN",
+            "name": "Terminal Santa Fe",
+            "companyName": "Shell",
+            "type": "destination",
+            "latitude": -31.6107,
+            "longitude": -60.6973,
+            "direction": "Ruta Nacional, Santa Fe",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.750989",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 772.66,
+          "drivingTime": 579,
+          "originStandbyTime": 19,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-22T18:12:35.750942",
+          "estimatedTimeArrival": "2025-10-23T03:51:35.750942",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 0,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.750991",
+          "updatedAt": null,
+          "deletedAt": null
+        }
+      ],
+      "status": "pending",
+      "createdAt": "2025-10-20T06:49:35.751001",
+      "updatedAt": null,
+      "deletedAt": null
+    },
+    {
+      "roadmapId": "RM-2025-004",
+      "trackingNumber": "TRK-90878",
+      "code": "ROADMAP-004",
+      "transportUnit": {
+        "code": "TU-503",
+        "tractor": {
+          "licensePlate": "ABC-280",
+          "vin": "1HGBH41JXMN701285",
+          "brand": "Mercedes-Benz",
+          "totalFuelTankVolume": 500,
+          "lastLatitude": -32.8895,
+          "lastLongitude": -68.8458,
+          "status": "active"
+        },
+        "trailer": {
+          "licensePlate": "XYZ-533",
+          "vin": "2HGBH41JXMN461036",
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 1
+            },
+            {
+              "cisternId": "CIST-2",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 2
+            }
+          ]
+        },
+        "status": "in_use",
+        "driver": 546
+      },
+      "driver": {
+        "driverId": 677,
+        "name": "Conductor 89",
+        "license": "B-25397335",
+        "phone": "+54 9 11 8622-4696"
+      },
+      "estimatedStart": "2025-10-21T00:49:35.751005",
+      "estimatedEnd": "2025-10-21T16:51:35.751005",
+      "startTimeArrival": null,
+      "totalDistance": 1604.67,
+      "totalLoadedDistance": 463.71,
+      "totalEmptyDistance": 1140.96,
+      "emptyDistanceRatio": 0.711,
+      "loadedVolumeTotal": 30000,
+      "cisternCapacity": 30000,
+      "utilizationRate": 0.289,
+      "roadmapDetails": [
+        {
+          "detailId": "RMD-001",
+          "sequence": 1,
+          "orderNumber": "ORD-3153",
+          "origin": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "origin",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751011",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "intermediate",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751013",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 463.71,
+          "drivingTime": 347,
+          "originStandbyTime": 30,
+          "destinationStandbyTime": 60,
+          "estimatedStart": "2025-10-21T00:49:35.751005",
+          "estimatedTimeArrival": "2025-10-21T06:36:35.751005",
+          "estimatedTimeDeparture": "2025-10-21T07:18:35.751005",
+          "loadStatus": "loaded",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 14241.051897576584,
+          "volumeRemaining": 15758.948102423416,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-B2",
+                "name": "Diesel Premium",
+                "code": "B2",
+                "type": "fuel"
+              },
+              "volume": 15758.948102423416,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751015",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-002",
+          "sequence": 2,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-C\u00d3R",
+            "name": "Terminal C\u00f3rdoba",
+            "companyName": "Shell",
+            "type": "depot",
+            "latitude": -31.4201,
+            "longitude": -64.1888,
+            "direction": "Ruta Nacional, C\u00f3rdoba",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751019",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-ROS",
+            "name": "Terminal Rosario",
+            "companyName": "Axion",
+            "type": "destination",
+            "latitude": -32.9468,
+            "longitude": -60.6393,
+            "direction": "Ruta Nacional, Rosario",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751020",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 376.51,
+          "drivingTime": 282,
+          "originStandbyTime": 28,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-21T07:18:35.751005",
+          "estimatedTimeArrival": "2025-10-21T12:00:35.751005",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 15758.948102423416,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751022",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-003",
+          "sequence": 3,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-ROS",
+            "name": "Terminal Rosario",
+            "companyName": "Axion",
+            "type": "depot",
+            "latitude": -32.9468,
+            "longitude": -60.6393,
+            "direction": "Ruta Nacional, Rosario",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751025",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "destination",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751027",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 764.45,
+          "drivingTime": 573,
+          "originStandbyTime": 6,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-21T07:18:35.751005",
+          "estimatedTimeArrival": "2025-10-21T16:51:35.751005",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 0,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751029",
+          "updatedAt": null,
+          "deletedAt": null
+        }
+      ],
+      "status": "pending",
+      "createdAt": "2025-10-20T06:49:35.751039",
+      "updatedAt": null,
+      "deletedAt": null
+    },
+    {
+      "roadmapId": "RM-2025-005",
+      "trackingNumber": "TRK-38252",
+      "code": "ROADMAP-005",
+      "transportUnit": {
+        "code": "TU-443",
+        "tractor": {
+          "licensePlate": "ABC-953",
+          "vin": "1HGBH41JXMN287207",
+          "brand": "Iveco",
+          "totalFuelTankVolume": 500,
+          "lastLatitude": -34.6037,
+          "lastLongitude": -58.3816,
+          "status": "active"
+        },
+        "trailer": {
+          "licensePlate": "XYZ-363",
+          "vin": "2HGBH41JXMN726769",
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 1
+            },
+            {
+              "cisternId": "CIST-2",
+              "capacity": 15000,
+              "unit": "liters",
+              "position": 2
+            }
+          ]
+        },
+        "status": "in_use",
+        "driver": 795
+      },
+      "driver": {
+        "driverId": 878,
+        "name": "Conductor 74",
+        "license": "B-47945032",
+        "phone": "+54 9 11 3377-5844"
+      },
+      "estimatedStart": "2025-10-20T16:49:35.751042",
+      "estimatedEnd": "2025-10-23T07:44:35.751042",
+      "startTimeArrival": null,
+      "totalDistance": 4789.46,
+      "totalLoadedDistance": 2855.89,
+      "totalEmptyDistance": 1933.57,
+      "emptyDistanceRatio": 0.4037,
+      "loadedVolumeTotal": 30000,
+      "cisternCapacity": 30000,
+      "utilizationRate": 0.5963,
+      "roadmapDetails": [
+        {
+          "detailId": "RMD-001",
+          "sequence": 1,
+          "orderNumber": "ORD-3521",
+          "origin": {
+            "code": "TERM-BUE",
+            "name": "Terminal Buenos Aires",
+            "companyName": "YPF",
+            "type": "origin",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "direction": "Ruta Nacional, Buenos Aires",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751049",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "intermediate",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751050",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 974.8,
+          "drivingTime": 731,
+          "originStandbyTime": 30,
+          "destinationStandbyTime": 43,
+          "estimatedStart": "2025-10-20T16:49:35.751042",
+          "estimatedTimeArrival": "2025-10-21T05:00:35.751042",
+          "estimatedTimeDeparture": "2025-10-21T05:42:35.751042",
+          "loadStatus": "loaded",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 12349.65610866509,
+          "volumeRemaining": 17650.34389133491,
+          "cisterns": [
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-A1",
+                "name": "Nafta Super",
+                "code": "A1",
+                "type": "fuel"
+              },
+              "volume": 17650.34389133491,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751052",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-002",
+          "sequence": 2,
+          "orderNumber": "ORD-9895",
+          "origin": {
+            "code": "TERM-MEN",
+            "name": "Terminal Mendoza",
+            "companyName": "Puma",
+            "type": "intermediate",
+            "latitude": -32.8895,
+            "longitude": -68.8458,
+            "direction": "Ruta Nacional, Mendoza",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751060",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-MAR",
+            "name": "Terminal Mar del Plata",
+            "companyName": "Axion",
+            "type": "intermediate",
+            "latitude": -38.0055,
+            "longitude": -57.5426,
+            "direction": "Ruta Nacional, Mar del Plata",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751061",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 1196.86,
+          "drivingTime": 897,
+          "originStandbyTime": 27,
+          "destinationStandbyTime": 48,
+          "estimatedStart": "2025-10-21T05:42:35.751042",
+          "estimatedTimeArrival": "2025-10-21T20:39:35.751042",
+          "estimatedTimeDeparture": "2025-10-21T21:28:35.751042",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 9016.76221007299,
+          "volumeRemaining": 8633.58168126192,
+          "cisterns": [
+            {
+              "cisternId": "CIST-1",
+              "product": {
+                "productId": "PROD-A2",
+                "name": "Nafta Premium",
+                "code": "A2",
+                "type": "fuel"
+              },
+              "volume": 4316.79084063096,
+              "unit": "liters"
+            },
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-B1",
+                "name": "Diesel",
+                "code": "B1",
+                "type": "fuel"
+              },
+              "volume": 4316.79084063096,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751064",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-003",
+          "sequence": 3,
+          "orderNumber": "ORD-7023",
+          "origin": {
+            "code": "TERM-MAR",
+            "name": "Terminal Mar del Plata",
+            "companyName": "Axion",
+            "type": "intermediate",
+            "latitude": -38.0055,
+            "longitude": -57.5426,
+            "direction": "Ruta Nacional, Mar del Plata",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751072",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "intermediate",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751073",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 1412.58,
+          "drivingTime": 1059,
+          "originStandbyTime": 9,
+          "destinationStandbyTime": 32,
+          "estimatedStart": "2025-10-21T21:28:35.751042",
+          "estimatedTimeArrival": "2025-10-22T15:07:35.751042",
+          "estimatedTimeDeparture": "2025-10-22T16:07:35.751042",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 8013.069274315329,
+          "volumeRemaining": 620.512406946591,
+          "cisterns": [
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-A2",
+                "name": "Nafta Premium",
+                "code": "A2",
+                "type": "fuel"
+              },
+              "volume": 310.2562034732955,
+              "unit": "liters"
+            },
+            {
+              "cisternId": "CIST-2",
+              "product": {
+                "productId": "PROD-C1",
+                "name": "Gasoil",
+                "code": "C1",
+                "type": "fuel"
+              },
+              "volume": 310.2562034732955,
+              "unit": "liters"
+            }
+          ],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751076",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-004",
+          "sequence": 4,
+          "orderNumber": "ORD-1272",
+          "origin": {
+            "code": "TERM-TUC",
+            "name": "Terminal Tucum\u00e1n",
+            "companyName": "Petrobras",
+            "type": "intermediate",
+            "latitude": -26.8083,
+            "longitude": -65.2176,
+            "direction": "Ruta Nacional, Tucum\u00e1n",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751081",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-LA ",
+            "name": "Terminal La Plata",
+            "companyName": "YPF",
+            "type": "intermediate",
+            "latitude": -34.9215,
+            "longitude": -57.9545,
+            "direction": "Ruta Nacional, La Plata",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751082",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 1152.73,
+          "drivingTime": 864,
+          "originStandbyTime": 2,
+          "destinationStandbyTime": 41,
+          "estimatedStart": "2025-10-22T16:07:35.751042",
+          "estimatedTimeArrival": "2025-10-23T06:31:35.751042",
+          "estimatedTimeDeparture": "2025-10-23T07:05:35.751042",
+          "loadStatus": "partial",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 620.512406946591,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751085",
+          "updatedAt": null,
+          "deletedAt": null
+        },
+        {
+          "detailId": "RMD-005",
+          "sequence": 5,
+          "orderNumber": null,
+          "origin": {
+            "code": "TERM-LA ",
+            "name": "Terminal La Plata",
+            "companyName": "YPF",
+            "type": "depot",
+            "latitude": -34.9215,
+            "longitude": -57.9545,
+            "direction": "Ruta Nacional, La Plata",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751088",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "destination": {
+            "code": "TERM-BUE",
+            "name": "Terminal Buenos Aires",
+            "companyName": "YPF",
+            "type": "destination",
+            "latitude": -34.6037,
+            "longitude": -58.3816,
+            "direction": "Ruta Nacional, Buenos Aires",
+            "isActive": true,
+            "createdAt": "2025-10-20T06:49:35.751089",
+            "updatedAt": null,
+            "deletedAt": null
+          },
+          "distance": 52.49,
+          "drivingTime": 39,
+          "originStandbyTime": 26,
+          "destinationStandbyTime": 0,
+          "estimatedStart": "2025-10-23T07:05:35.751042",
+          "estimatedTimeArrival": "2025-10-23T07:44:35.751042",
+          "estimatedTimeDeparture": null,
+          "loadStatus": "empty",
+          "volumeLoaded": 0,
+          "volumeUnloaded": 0,
+          "volumeRemaining": 0,
+          "cisterns": [],
+          "status": "pending",
+          "createdAt": "2025-10-20T06:49:35.751091",
+          "updatedAt": null,
+          "deletedAt": null
+        }
+      ],
+      "status": "pending",
+      "createdAt": "2025-10-20T06:49:35.751100",
+      "updatedAt": null,
+      "deletedAt": null
+    }
+  ],
+  "radius": 50
+}

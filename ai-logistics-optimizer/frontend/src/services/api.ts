@@ -1,9 +1,15 @@
 /**
  * API Service
  * Cliente para comunicación con el backend FastAPI
+ * Soporta rutas simples (v1) y roadmaps multi-destino (v2)
  */
 
 import axios, { AxiosError } from 'axios';
+import type {
+  Roadmap,
+  AnalyzeRoadmapsResponse,
+  CalculateImpactResponse
+} from '../types/roadmap';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
 
@@ -125,3 +131,72 @@ export const checkHealth = async (): Promise<boolean> => {
     return false;
   }
 };
+
+// ============================================
+// API V2 - ROADMAPS
+// ============================================
+
+/**
+ * Analiza roadmaps y genera clusters (API v2)
+ */
+export const analyzeRoadmaps = async (roadmaps: Roadmap[]): Promise<AnalyzeRoadmapsResponse> => {
+  try {
+    const response = await axios.post<AnalyzeRoadmapsResponse>(
+      `${API_BASE_URL}/api/v2/analyze-roadmaps`,
+      { roadmaps },
+      {
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        timeout: 30000,
+      }
+    );
+    return response.data;
+  } catch (error) {
+    if (axios.isAxiosError(error)) {
+      const axiosError = error as AxiosError;
+      if (axiosError.response) {
+        throw new Error(`Error del servidor: ${axiosError.response.status} - ${JSON.stringify(axiosError.response.data)}`);
+      } else if (axiosError.request) {
+        throw new Error('No se pudo conectar con el servidor. Asegúrate de que el backend esté ejecutándose en http://localhost:8000');
+      }
+    }
+    throw new Error(`Error al analizar roadmaps: ${error}`);
+  }
+};
+
+/**
+ * Calcula el impacto estimado de un cluster para roadmaps (API v2)
+ */
+export const calculateRoadmapImpact = async (
+  cluster: { lat: number; lon: number },
+  roadmaps: Roadmap[],
+  radius: number = 50
+): Promise<CalculateImpactResponse> => {
+  try {
+    const response = await axios.post<CalculateImpactResponse>(
+      `${API_BASE_URL}/api/v2/calculate-impact`,
+      { cluster, roadmaps, radius },
+      {
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        timeout: 30000,
+      }
+    );
+    return response.data;
+  } catch (error) {
+    if (axios.isAxiosError(error)) {
+      const axiosError = error as AxiosError;
+      if (axiosError.response) {
+        throw new Error(`Error del servidor: ${axiosError.response.status}`);
+      } else if (axiosError.request) {
+        throw new Error('No se pudo conectar con el servidor');
+      }
+    }
+    throw new Error(`Error al calcular impacto: ${error}`);
+  }
+};
+
+// Re-export types
+export type { Roadmap, AnalyzeRoadmapsResponse, CalculateImpactResponse } from '../types/roadmap';

@@ -1,10 +1,19 @@
-# AI Logistics Optimizer
+# 🚛 AI Logistics Optimizer v2.0
 
-Sistema inteligente para identificar zonas donde los camiones recorren kilómetros vacíos y sugerir puntos estratégicos (clusters) para optimizar rutas logísticas.
+Sistema inteligente para análisis y optimización de rutas logísticas con soporte para **roadmaps multi-destino**. Identifica zonas donde los camiones recorren kilómetros vacíos, detecta subutilización de capacidad y sugiere puntos estratégicos (clusters) para optimizar operaciones.
+
+## ✨ Novedades v2.0
+
+- ✅ **Roadmaps con múltiples paradas** - Análisis de viajes complejos con paradas intermedias
+- ✅ **Estado de carga por segmento** - Loaded, Partial, Empty
+- ✅ **Detección de subutilización** - Identifica cargas parciales ineficientes
+- ✅ **Métricas avanzadas** - Utilización, segmentos problemáticos, impacto estimado
+- ✅ **Visualización mejorada** - Mapa interactivo con segmentos coloreados
+- ✅ **Recomendaciones con ROI** - Ahorro en km, costos y CO₂
 
 ## 🎯 Objetivo
 
-Analizar rutas de transporte, identificar patrones de recorridos vacíos y proporcionar recomendaciones basadas en clustering para reducir costos operativos.
+Analizar operaciones logísticas reales con múltiples destinos, identificar patrones de ineficiencia (retornos vacíos y subutilización) y proporcionar recomendaciones basadas en clustering para reducir costos operativos y emisiones.
 
 ## 🏗️ Arquitectura
 
