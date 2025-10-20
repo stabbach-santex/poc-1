@@ -1,0 +1,139 @@
+{
+  "routes": [
+    {
+      "truck_id": 1,
+      "origen_lat": -34.6037,
+      "origen_lon": -58.3816,
+      "destino_lat": -31.4201,
+      "destino_lon": -64.1888,
+      "km_totales": 710,
+      "km_vacios": 180
+    },
+    {
+      "truck_id": 2,
+      "origin_lat": -32.9468,
+      "origin_lon": -60.6393,
+      "destination_lat": -34.6037,
+      "destination_lon": -58.3816,
+      "total_km": 305,
+      "empty_km": 90
+    },
+    {
+      "truck_id": 3,
+      "origen_lat": -31.4201,
+      "origen_lon": -64.1888,
+      "destino_lat": -32.9468,
+      "destino_lon": -60.6393,
+      "km_totales": 420,
+      "km_vacios": 120
+    },
+    {
+      "truck_id": 4,
+      "origin_lat": -34.9215,
+      "origin_lon": -57.9545,
+      "destination_lat": -38.0055,
+      "destination_lon": -57.5426,
+      "total_km": 395,
+      "empty_km": 0
+    },
+    {
+      "truck_id": 5,
+      "origen_lat": -32.8895,
+      "origen_lon": -68.8458,
+      "destino_lat": -31.4201,
+      "destino_lon": -64.1888,
+      "km_totales": 540,
+      "km_vacios": 160
+    },
+    {
+      "truck_id": 6,
+      "origin_lat": -26.8083,
+      "origin_lon": -65.2176,
+      "destination_lat": -24.7859,
+      "destination_lon": -65.4117,
+      "total_km": 235,
+      "empty_km": 70
+    },
+    {
+      "truck_id": 7,
+      "origen_lat": -31.6107,
+      "origen_lon": -60.6973,
+      "destino_lat": -32.9468,
+      "destino_lon": -60.6393,
+      "km_totales": 155,
+      "km_vacios": 0
+    },
+    {
+      "truck_id": 8,
+      "origin_lat": -34.6037,
+      "origin_lon": -58.3816,
+      "destination_lat": -32.9468,
+      "destination_lon": -60.6393,
+      "total_km": 315,
+      "empty_km": 95
+    },
+    {
+      "truck_id": 9,
+      "origen_lat": -31.4201,
+      "origen_lon": -64.1888,
+      "destino_lat": -34.6037,
+      "destino_lon": -58.3816,
+      "km_totales": 705,
+      "km_vacios": 175
+    },
+    {
+      "truck_id": 10,
+      "origin_lat": -38.7183,
+      "origin_lon": -62.2663,
+      "destination_lat": -34.9215,
+      "destination_lon": -57.9545,
+      "total_km": 585,
+      "empty_km": 140
+    },
+    {
+      "truck_id": 11,
+      "origen_lat": -27.4514,
+      "origen_lon": -58.9867,
+      "destino_lat": -31.6107,
+      "destino_lon": -60.6973,
+      "km_totales": 495,
+      "km_vacios": 130
+    },
+    {
+      "truck_id": 12,
+      "origin_lat": -32.9468,
+      "origin_lon": -60.6393,
+      "destination_lat": -31.4201,
+      "destination_lon": -64.1888,
+      "total_km": 425,
+      "empty_km": 0
+    },
+    {
+      "truck_id": 13,
+      "origen_lat": -34.6037,
+      "origen_lon": -58.3816,
+      "destino_lat": -38.0055,
+      "destino_lon": -57.5426,
+      "km_totales": 405,
+      "km_vacios": 100
+    },
+    {
+      "truck_id": 14,
+      "origin_lat": -31.4201,
+      "origin_lon": -64.1888,
+      "destination_lat": -32.8895,
+      "destination_lon": -68.8458,
+      "total_km": 535,
+      "empty_km": 155
+    },
+    {
+      "truck_id": 15,
+      "origen_lat": -32.9468,
+      "origen_lon": -60.6393,
+      "destino_lat": -34.9215,
+      "destino_lon": -57.9545,
+      "km_totales": 385,
+      "km_vacios": 110
+    }
+  ]
+}
